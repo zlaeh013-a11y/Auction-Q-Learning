@@ -1,0 +1,34 @@
+{
+  "state_kind": "margin_pair",
+  "gamma": 1.0,
+  "alpha": 0.04,
+  "episodes": 100000,
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "validation": 16000000,
+  "test": 17000000,
+  "validation_count": 2000,
+  "test_per_seed": 2000,
+  "stride": 10000,
+  "pairs": [
+    [
+      "q",
+      "rule"
+    ],
+    [
+      "sarsa",
+      "rule"
+    ],
+    [
+      "q",
+      "sarsa"
+    ]
+  ],
+  "base_q_sha256": "41b44c7b8a08030bf825a07bc3df4255fc11bca5749174e2e5724d560a9452b5",
+  "shared_feasibility_mask": true
+}

@@ -1,0 +1,98 @@
+{
+  "settings": {
+    "episodes": 100000,
+    "seeds": 5,
+    "checkpoints": [
+      0,
+      100,
+      1000,
+      5000,
+      10000,
+      25000,
+      50000,
+      75000,
+      100000
+    ],
+    "validation": 2000,
+    "curve": 2000,
+    "test": 6000
+  },
+  "learners": {
+    "q": {
+      "alpha": 0.04,
+      "gamma": 1.0,
+      "state": "base"
+    },
+    "myopic": {
+      "alpha": 0.04,
+      "gamma": 0,
+      "state": "base"
+    },
+    "gamma50": {
+      "alpha": 0.04,
+      "gamma": 0.5,
+      "state": "base"
+    },
+    "gamma80": {
+      "alpha": 0.04,
+      "gamma": 0.8,
+      "state": "base"
+    },
+    "gamma95": {
+      "alpha": 0.04,
+      "gamma": 0.95,
+      "state": "base"
+    },
+    "gamma99": {
+      "alpha": 0.04,
+      "gamma": 0.99,
+      "state": "base"
+    },
+    "alpha01": {
+      "alpha": 0.01,
+      "gamma": 1.0,
+      "state": "base"
+    },
+    "alpha08": {
+      "alpha": 0.08,
+      "gamma": 1.0,
+      "state": "base"
+    },
+    "alpha12": {
+      "alpha": 0.12,
+      "gamma": 1.0,
+      "state": "base"
+    },
+    "no_time": {
+      "alpha": 0.04,
+      "gamma": 1.0,
+      "state": "no_time"
+    },
+    "no_cash": {
+      "alpha": 0.04,
+      "gamma": 1.0,
+      "state": "no_cash"
+    },
+    "no_rivals": {
+      "alpha": 0.04,
+      "gamma": 1.0,
+      "state": "no_rivals"
+    },
+    "fine_margin": {
+      "alpha": 0.04,
+      "gamma": 1.0,
+      "state": "fine_margin"
+    }
+  },
+  "seed_ids": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "gamma_eval": 1.0,
+  "independent_test_start": 7700000,
+  "curve_start": 3100000,
+  "matched_base_q_archive_sha256": "41b44c7b8a08030bf825a07bc3df4255fc11bca5749174e2e5724d560a9452b5"
+}

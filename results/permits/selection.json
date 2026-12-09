@@ -1,0 +1,59 @@
+{
+  "2": {
+    "families": {
+      "single": {
+        "permits": 2,
+        "family": "single",
+        "a": 95,
+        "b": 95,
+        "validation_return": 197.86448427219526
+      },
+      "split": {
+        "permits": 2,
+        "family": "split",
+        "a": 80,
+        "b": 120,
+        "validation_return": 210.00174095930436
+      }
+    },
+    "primary_fixed": "split"
+  },
+  "3": {
+    "families": {
+      "single": {
+        "permits": 3,
+        "family": "single",
+        "a": 60,
+        "b": 60,
+        "validation_return": 199.9006714969263
+      },
+      "split": {
+        "permits": 3,
+        "family": "split",
+        "a": 50,
+        "b": 120,
+        "validation_return": 223.20937974715463
+      }
+    },
+    "primary_fixed": "split"
+  },
+  "4": {
+    "families": {
+      "single": {
+        "permits": 4,
+        "family": "single",
+        "a": 50,
+        "b": 50,
+        "validation_return": 198.96416902240537
+      },
+      "split": {
+        "permits": 4,
+        "family": "split",
+        "a": 40,
+        "b": 120,
+        "validation_return": 228.01295921497214
+      }
+    },
+    "primary_fixed": "split"
+  }
+}

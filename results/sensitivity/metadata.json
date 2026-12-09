@@ -1,0 +1,136 @@
+{
+  "design": {
+    "settings": {
+      "episodes": 100000,
+      "seeds": 5,
+      "checkpoints": [
+        0,
+        100,
+        1000,
+        5000,
+        10000,
+        25000,
+        50000,
+        75000,
+        100000
+      ],
+      "validation": 2000,
+      "curve": 2000,
+      "test": 6000
+    },
+    "learners": {
+      "q": {
+        "alpha": 0.04,
+        "gamma": 1.0,
+        "state": "base"
+      },
+      "myopic": {
+        "alpha": 0.04,
+        "gamma": 0,
+        "state": "base"
+      },
+      "gamma50": {
+        "alpha": 0.04,
+        "gamma": 0.5,
+        "state": "base"
+      },
+      "gamma80": {
+        "alpha": 0.04,
+        "gamma": 0.8,
+        "state": "base"
+      },
+      "gamma95": {
+        "alpha": 0.04,
+        "gamma": 0.95,
+        "state": "base"
+      },
+      "gamma99": {
+        "alpha": 0.04,
+        "gamma": 0.99,
+        "state": "base"
+      },
+      "alpha01": {
+        "alpha": 0.01,
+        "gamma": 1.0,
+        "state": "base"
+      },
+      "alpha08": {
+        "alpha": 0.08,
+        "gamma": 1.0,
+        "state": "base"
+      },
+      "alpha12": {
+        "alpha": 0.12,
+        "gamma": 1.0,
+        "state": "base"
+      },
+      "no_time": {
+        "alpha": 0.04,
+        "gamma": 1.0,
+        "state": "no_time"
+      },
+      "no_cash": {
+        "alpha": 0.04,
+        "gamma": 1.0,
+        "state": "no_cash"
+      },
+      "no_rivals": {
+        "alpha": 0.04,
+        "gamma": 1.0,
+        "state": "no_rivals"
+      },
+      "fine_margin": {
+        "alpha": 0.04,
+        "gamma": 1.0,
+        "state": "fine_margin"
+      }
+    },
+    "seed_ids": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "gamma_eval": 1.0,
+    "independent_test_start": 7700000,
+    "curve_start": 3100000,
+    "matched_base_q_archive_sha256": "41b44c7b8a08030bf825a07bc3df4255fc11bca5749174e2e5724d560a9452b5"
+  },
+  "start_utc": "2026-12-08T05:02:52.654451+00:00",
+  "end_utc": "2026-12-08T05:04:24.208337+00:00",
+  "elapsed_seconds": 91.55390013099986,
+  "os": "Debian GNU/Linux 13 (trixie)",
+  "kernel": "6.18.64",
+  "machine": "x86_64",
+  "cpu_model": "AMD EPYC 9V45 96-Core Processor",
+  "logical_cpus": 9,
+  "accessible_cpus": 9,
+  "ram_gib": 9.73,
+  "gpu_used": false,
+  "python": "3.12.16",
+  "packages": {
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "matplotlib": "3.10.8"
+  },
+  "sha256": {
+    "sensitivity.py": "11403e6dacd54e95375a606a49a4cc9a9c877145d440158f70afb47c5dde841f",
+    "auction.py": "9ee7368a64916e01935189316ae3c1b444966c1765284327c43878133995c093",
+    "q_learning.py": "9fee0a27309bd01cc5bdfecc6d977a78685e70dc6b8d40b31e588d850284078d",
+    "experiment.py": "0db6937afa6343864dacdb866a43a602eeebc1dc4f33513954697b54f5e1ad80",
+    "reproducibility.py": "5af0a35deea0682cb971333fc90d756cb1f50f40752ddb62a951442c3b48a708",
+    "data/catalog.csv": "f29858ed94ac86a9a2fc97b4aac282b99eb736f3e5167ae18e04698b556d52fd",
+    "data/cpi_kr.csv": "e79435bfd8727712bd53a388f3cba05af3af867fbf4ec90e9db9be849cae58eb"
+  },
+  "result_files": [
+    "alpha_curve.csv",
+    "alpha_sensitivity.csv",
+    "gamma_sensitivity.csv",
+    "paired_differences.csv",
+    "protocol.json",
+    "state_ablation.csv",
+    "summary.json",
+    "test_episodes.npz"
+  ]
+}

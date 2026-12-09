@@ -1,0 +1,1859 @@
+{
+  "fields": [
+    "return",
+    "gap",
+    "first",
+    "wins",
+    "early_wins",
+    "bids",
+    "low_bids",
+    "high_bids",
+    "spent",
+    "first_win_round"
+  ],
+  "settings": {
+    "permits": [
+      2,
+      3,
+      4
+    ],
+    "budget": 5800000,
+    "permits_apply_to": "all_four_firms",
+    "legacy_gate": 50,
+    "single_grid": [
+      0,
+      5,
+      10,
+      15,
+      20,
+      25,
+      30,
+      35,
+      40,
+      45,
+      50,
+      55,
+      60,
+      65,
+      70,
+      75,
+      80,
+      85,
+      90,
+      95,
+      100,
+      105,
+      110,
+      115,
+      120
+    ],
+    "paired_grid": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        10
+      ],
+      [
+        0,
+        20
+      ],
+      [
+        0,
+        30
+      ],
+      [
+        0,
+        40
+      ],
+      [
+        0,
+        50
+      ],
+      [
+        0,
+        60
+      ],
+      [
+        0,
+        70
+      ],
+      [
+        0,
+        80
+      ],
+      [
+        0,
+        90
+      ],
+      [
+        0,
+        100
+      ],
+      [
+        0,
+        110
+      ],
+      [
+        0,
+        120
+      ],
+      [
+        5,
+        5
+      ],
+      [
+        10,
+        0
+      ],
+      [
+        10,
+        10
+      ],
+      [
+        10,
+        20
+      ],
+      [
+        10,
+        30
+      ],
+      [
+        10,
+        40
+      ],
+      [
+        10,
+        50
+      ],
+      [
+        10,
+        60
+      ],
+      [
+        10,
+        70
+      ],
+      [
+        10,
+        80
+      ],
+      [
+        10,
+        90
+      ],
+      [
+        10,
+        100
+      ],
+      [
+        10,
+        110
+      ],
+      [
+        10,
+        120
+      ],
+      [
+        15,
+        15
+      ],
+      [
+        20,
+        0
+      ],
+      [
+        20,
+        10
+      ],
+      [
+        20,
+        20
+      ],
+      [
+        20,
+        30
+      ],
+      [
+        20,
+        40
+      ],
+      [
+        20,
+        50
+      ],
+      [
+        20,
+        60
+      ],
+      [
+        20,
+        70
+      ],
+      [
+        20,
+        80
+      ],
+      [
+        20,
+        90
+      ],
+      [
+        20,
+        100
+      ],
+      [
+        20,
+        110
+      ],
+      [
+        20,
+        120
+      ],
+      [
+        25,
+        25
+      ],
+      [
+        30,
+        0
+      ],
+      [
+        30,
+        10
+      ],
+      [
+        30,
+        20
+      ],
+      [
+        30,
+        30
+      ],
+      [
+        30,
+        40
+      ],
+      [
+        30,
+        50
+      ],
+      [
+        30,
+        60
+      ],
+      [
+        30,
+        70
+      ],
+      [
+        30,
+        80
+      ],
+      [
+        30,
+        90
+      ],
+      [
+        30,
+        100
+      ],
+      [
+        30,
+        110
+      ],
+      [
+        30,
+        120
+      ],
+      [
+        35,
+        35
+      ],
+      [
+        40,
+        0
+      ],
+      [
+        40,
+        10
+      ],
+      [
+        40,
+        20
+      ],
+      [
+        40,
+        30
+      ],
+      [
+        40,
+        40
+      ],
+      [
+        40,
+        50
+      ],
+      [
+        40,
+        60
+      ],
+      [
+        40,
+        70
+      ],
+      [
+        40,
+        80
+      ],
+      [
+        40,
+        90
+      ],
+      [
+        40,
+        100
+      ],
+      [
+        40,
+        110
+      ],
+      [
+        40,
+        120
+      ],
+      [
+        45,
+        45
+      ],
+      [
+        50,
+        0
+      ],
+      [
+        50,
+        10
+      ],
+      [
+        50,
+        20
+      ],
+      [
+        50,
+        30
+      ],
+      [
+        50,
+        40
+      ],
+      [
+        50,
+        50
+      ],
+      [
+        50,
+        60
+      ],
+      [
+        50,
+        70
+      ],
+      [
+        50,
+        80
+      ],
+      [
+        50,
+        90
+      ],
+      [
+        50,
+        100
+      ],
+      [
+        50,
+        110
+      ],
+      [
+        50,
+        120
+      ],
+      [
+        55,
+        55
+      ],
+      [
+        60,
+        0
+      ],
+      [
+        60,
+        10
+      ],
+      [
+        60,
+        20
+      ],
+      [
+        60,
+        30
+      ],
+      [
+        60,
+        40
+      ],
+      [
+        60,
+        50
+      ],
+      [
+        60,
+        60
+      ],
+      [
+        60,
+        70
+      ],
+      [
+        60,
+        80
+      ],
+      [
+        60,
+        90
+      ],
+      [
+        60,
+        100
+      ],
+      [
+        60,
+        110
+      ],
+      [
+        60,
+        120
+      ],
+      [
+        65,
+        65
+      ],
+      [
+        70,
+        0
+      ],
+      [
+        70,
+        10
+      ],
+      [
+        70,
+        20
+      ],
+      [
+        70,
+        30
+      ],
+      [
+        70,
+        40
+      ],
+      [
+        70,
+        50
+      ],
+      [
+        70,
+        60
+      ],
+      [
+        70,
+        70
+      ],
+      [
+        70,
+        80
+      ],
+      [
+        70,
+        90
+      ],
+      [
+        70,
+        100
+      ],
+      [
+        70,
+        110
+      ],
+      [
+        70,
+        120
+      ],
+      [
+        75,
+        75
+      ],
+      [
+        80,
+        0
+      ],
+      [
+        80,
+        10
+      ],
+      [
+        80,
+        20
+      ],
+      [
+        80,
+        30
+      ],
+      [
+        80,
+        40
+      ],
+      [
+        80,
+        50
+      ],
+      [
+        80,
+        60
+      ],
+      [
+        80,
+        70
+      ],
+      [
+        80,
+        80
+      ],
+      [
+        80,
+        90
+      ],
+      [
+        80,
+        100
+      ],
+      [
+        80,
+        110
+      ],
+      [
+        80,
+        120
+      ],
+      [
+        85,
+        85
+      ],
+      [
+        90,
+        0
+      ],
+      [
+        90,
+        10
+      ],
+      [
+        90,
+        20
+      ],
+      [
+        90,
+        30
+      ],
+      [
+        90,
+        40
+      ],
+      [
+        90,
+        50
+      ],
+      [
+        90,
+        60
+      ],
+      [
+        90,
+        70
+      ],
+      [
+        90,
+        80
+      ],
+      [
+        90,
+        90
+      ],
+      [
+        90,
+        100
+      ],
+      [
+        90,
+        110
+      ],
+      [
+        90,
+        120
+      ],
+      [
+        95,
+        95
+      ],
+      [
+        100,
+        0
+      ],
+      [
+        100,
+        10
+      ],
+      [
+        100,
+        20
+      ],
+      [
+        100,
+        30
+      ],
+      [
+        100,
+        40
+      ],
+      [
+        100,
+        50
+      ],
+      [
+        100,
+        60
+      ],
+      [
+        100,
+        70
+      ],
+      [
+        100,
+        80
+      ],
+      [
+        100,
+        90
+      ],
+      [
+        100,
+        100
+      ],
+      [
+        100,
+        110
+      ],
+      [
+        100,
+        120
+      ],
+      [
+        105,
+        105
+      ],
+      [
+        110,
+        0
+      ],
+      [
+        110,
+        10
+      ],
+      [
+        110,
+        20
+      ],
+      [
+        110,
+        30
+      ],
+      [
+        110,
+        40
+      ],
+      [
+        110,
+        50
+      ],
+      [
+        110,
+        60
+      ],
+      [
+        110,
+        70
+      ],
+      [
+        110,
+        80
+      ],
+      [
+        110,
+        90
+      ],
+      [
+        110,
+        100
+      ],
+      [
+        110,
+        110
+      ],
+      [
+        110,
+        120
+      ],
+      [
+        115,
+        115
+      ],
+      [
+        120,
+        0
+      ],
+      [
+        120,
+        10
+      ],
+      [
+        120,
+        20
+      ],
+      [
+        120,
+        30
+      ],
+      [
+        120,
+        40
+      ],
+      [
+        120,
+        50
+      ],
+      [
+        120,
+        60
+      ],
+      [
+        120,
+        70
+      ],
+      [
+        120,
+        80
+      ],
+      [
+        120,
+        90
+      ],
+      [
+        120,
+        100
+      ],
+      [
+        120,
+        110
+      ],
+      [
+        120,
+        120
+      ]
+    ],
+    "periods": {
+      "train": [
+        "2024-12",
+        "2025-01",
+        "2025-02",
+        "2025-03",
+        "2025-04",
+        "2025-05",
+        "2025-06",
+        "2025-07",
+        "2025-08",
+        "2025-09",
+        "2025-10"
+      ],
+      "validation": [
+        "2025-11",
+        "2025-12",
+        "2026-01",
+        "2026-02"
+      ],
+      "test": [
+        "2026-03",
+        "2026-04",
+        "2026-05",
+        "2026-06",
+        "2026-07",
+        "2026-08",
+        "2026-09",
+        "2026-10"
+      ]
+    },
+    "gamma_eval": 1.0,
+    "train_gamma": {
+      "q": 1.0,
+      "myopic": 0.0
+    },
+    "alpha": 0.04,
+    "episodes_per_seed": 100000,
+    "seeds": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "validation_start": 8700000,
+    "validation_count": 2000,
+    "test_start": 9700000,
+    "test_count": 6000,
+    "market_rng_start": 100000,
+    "exploration_rng_start": 200000,
+    "fitted_counts": [
+      2,
+      4
+    ],
+    "reused_count": 3,
+    "seed_pairing": "same exogenous auctions for every policy and permit count",
+    "primary": "Q minus the validation winner of single and split fixed gates; 3 permits primary, 2/4 sensitivity",
+    "tie_break": "larger validation mean; smaller |a-b|; closer to (50,50); smaller (a,b). Between fixed families: single first",
+    "base_q_sha256": "41b44c7b8a08030bf825a07bc3df4255fc11bca5749174e2e5724d560a9452b5",
+    "workers": 6
+  },
+  "selection": {
+    "2": {
+      "families": {
+        "single": {
+          "permits": 2,
+          "family": "single",
+          "a": 95,
+          "b": 95,
+          "validation_return": 197.86448427219526
+        },
+        "split": {
+          "permits": 2,
+          "family": "split",
+          "a": 80,
+          "b": 120,
+          "validation_return": 210.00174095930436
+        }
+      },
+      "primary_fixed": "split"
+    },
+    "3": {
+      "families": {
+        "single": {
+          "permits": 3,
+          "family": "single",
+          "a": 60,
+          "b": 60,
+          "validation_return": 199.9006714969263
+        },
+        "split": {
+          "permits": 3,
+          "family": "split",
+          "a": 50,
+          "b": 120,
+          "validation_return": 223.20937974715463
+        }
+      },
+      "primary_fixed": "split"
+    },
+    "4": {
+      "families": {
+        "single": {
+          "permits": 4,
+          "family": "single",
+          "a": 50,
+          "b": 50,
+          "validation_return": 198.96416902240537
+        },
+        "split": {
+          "permits": 4,
+          "family": "split",
+          "a": 40,
+          "b": 120,
+          "validation_return": 228.01295921497214
+        }
+      },
+      "primary_fixed": "split"
+    }
+  },
+  "policies": [
+    {
+      "permits": 2,
+      "policy": "q",
+      "return": 208.5730598194516,
+      "gap": 7.361448321059204,
+      "first": 0.5421333333333334,
+      "wins": 1.9222333333333332,
+      "early_wins": 0.12456666666666667,
+      "bids": 3.1194,
+      "low_bids": 2.9370666666666665,
+      "high_bids": 0.18233333333333332,
+      "spent": 439.7902697399958,
+      "first_win_round": 9.174266666666666,
+      "no_win_rate": 0.0,
+      "high_bid_share": 0.05845141159624714
+    },
+    {
+      "permits": 2,
+      "policy": "myopic",
+      "return": 85.65371973078716,
+      "gap": -117.51093038895492,
+      "first": 0.06276666666666667,
+      "wins": 2.0,
+      "early_wins": 1.9779666666666667,
+      "bids": 3.1285,
+      "low_bids": 0.5706333333333333,
+      "high_bids": 2.5578666666666665,
+      "spent": 304.39531871333276,
+      "first_win_round": 1.6004,
+      "no_win_rate": 0.0,
+      "high_bid_share": 0.8176016195194715
+    },
+    {
+      "permits": 2,
+      "policy": "legacy",
+      "return": 158.5707375551593,
+      "gap": -39.15333969495671,
+      "first": 0.2931666666666667,
+      "wins": 1.9995,
+      "early_wins": 1.0735,
+      "bids": 3.633,
+      "low_bids": 1.2918333333333334,
+      "high_bids": 2.3411666666666666,
+      "spent": 424.68317908333506,
+      "first_win_round": 3.926833333333333,
+      "no_win_rate": 0.0,
+      "high_bid_share": 0.6444169189833929
+    },
+    {
+      "permits": 2,
+      "policy": "single",
+      "return": 194.2403141790018,
+      "gap": -2.9346282572749485,
+      "first": 0.509,
+      "wins": 1.6636666666666666,
+      "early_wins": 0.33266666666666667,
+      "bids": 2.716,
+      "low_bids": 1.6956666666666667,
+      "high_bids": 1.0203333333333333,
+      "spent": 435.9682623500017,
+      "first_win_round": 8.148444142152695,
+      "no_win_rate": 0.019833333333333335,
+      "high_bid_share": 0.37567501227295036
+    },
+    {
+      "permits": 2,
+      "policy": "split",
+      "return": 209.22069804140628,
+      "gap": 11.233295197412343,
+      "first": 0.5691666666666667,
+      "wins": 1.8245,
+      "early_wins": 0.2965,
+      "bids": 3.4646666666666666,
+      "low_bids": 2.7915,
+      "high_bids": 0.6731666666666667,
+      "spent": 448.7212645166681,
+      "first_win_round": 8.198586334567485,
+      "no_win_rate": 0.009666666666666667,
+      "high_bid_share": 0.19429478545314605
+    },
+    {
+      "permits": 3,
+      "policy": "q",
+      "return": 221.71941397733156,
+      "gap": -17.81016598247264,
+      "first": 0.42756666666666665,
+      "wins": 2.719533333333333,
+      "early_wins": 0.07496666666666667,
+      "bids": 4.7295,
+      "low_bids": 4.529133333333333,
+      "high_bids": 0.20036666666666667,
+      "spent": 506.7326034033391,
+      "first_win_round": 9.399433333333333,
+      "no_win_rate": 0.0,
+      "high_bid_share": 0.04236529583817881
+    },
+    {
+      "permits": 3,
+      "policy": "myopic",
+      "return": 123.36926936197959,
+      "gap": -119.24292566760352,
+      "first": 0.0613,
+      "wins": 2.9694666666666665,
+      "early_wins": 2.5592333333333332,
+      "bids": 4.695266666666667,
+      "low_bids": 1.1302333333333334,
+      "high_bids": 3.5650333333333335,
+      "spent": 437.53065220999906,
+      "first_win_round": 1.626,
+      "no_win_rate": 0.0,
+      "high_bid_share": 0.759282397875875
+    },
+    {
+      "permits": 3,
+      "policy": "legacy",
+      "return": 194.49327741014122,
+      "gap": -40.71732860389024,
+      "first": 0.2995,
+      "wins": 2.515833333333333,
+      "early_wins": 0.9851666666666666,
+      "bids": 4.642833333333333,
+      "low_bids": 1.7923333333333333,
+      "high_bids": 2.8505,
+      "spent": 512.9286481333338,
+      "first_win_round": 4.190666666666667,
+      "no_win_rate": 0.0,
+      "high_bid_share": 0.6139569946512546
+    },
+    {
+      "permits": 3,
+      "policy": "single",
+      "return": 197.28597648396246,
+      "gap": -36.71039096069458,
+      "first": 0.323,
+      "wins": 2.276666666666667,
+      "early_wins": 0.7286666666666667,
+      "bids": 4.3425,
+      "low_bids": 1.973,
+      "high_bids": 2.3695,
+      "spent": 509.28603928333484,
+      "first_win_round": 5.114333333333334,
+      "no_win_rate": 0.0,
+      "high_bid_share": 0.5456534254461716
+    },
+    {
+      "permits": 3,
+      "policy": "split",
+      "return": 219.48456319319234,
+      "gap": -17.485810087115766,
+      "first": 0.413,
+      "wins": 2.4485,
+      "early_wins": 0.433,
+      "bids": 6.0696666666666665,
+      "low_bids": 5.4565,
+      "high_bids": 0.6131666666666666,
+      "spent": 501.77863926666566,
+      "first_win_round": 6.770166666666666,
+      "no_win_rate": 0.0,
+      "high_bid_share": 0.10102147289801747
+    },
+    {
+      "permits": 4,
+      "policy": "q",
+      "return": 222.1633622931644,
+      "gap": -31.933724324296453,
+      "first": 0.3591666666666667,
+      "wins": 2.9396666666666667,
+      "early_wins": 0.09106666666666667,
+      "bids": 5.442833333333334,
+      "low_bids": 5.157566666666667,
+      "high_bids": 0.28526666666666667,
+      "spent": 523.2399860000023,
+      "first_win_round": 9.491833333333334,
+      "no_win_rate": 0.0,
+      "high_bid_share": 0.052411427871513
+    },
+    {
+      "permits": 4,
+      "policy": "myopic",
+      "return": 142.91415250393405,
+      "gap": -110.75175005304995,
+      "first": 0.06316666666666666,
+      "wins": 3.6834333333333333,
+      "early_wins": 2.765433333333333,
+      "bids": 5.5835333333333335,
+      "low_bids": 1.2745666666666666,
+      "high_bids": 4.308966666666667,
+      "spent": 517.3442798699987,
+      "first_win_round": 1.6024666666666667,
+      "no_win_rate": 0.0,
+      "high_bid_share": 0.7717275799075853
+    },
+    {
+      "permits": 4,
+      "policy": "legacy",
+      "return": 196.30177129880755,
+      "gap": -53.37767162082125,
+      "first": 0.24466666666666667,
+      "wins": 2.5285,
+      "early_wins": 0.9676666666666667,
+      "bids": 4.7843333333333335,
+      "low_bids": 1.8726666666666667,
+      "high_bids": 2.9116666666666666,
+      "spent": 517.4526983666667,
+      "first_win_round": 4.253666666666667,
+      "no_win_rate": 0.0,
+      "high_bid_share": 0.6085835713788058
+    },
+    {
+      "permits": 4,
+      "policy": "single",
+      "return": 196.30177129880755,
+      "gap": -53.37767162082125,
+      "first": 0.24466666666666667,
+      "wins": 2.5285,
+      "early_wins": 0.9676666666666667,
+      "bids": 4.7843333333333335,
+      "low_bids": 1.8726666666666667,
+      "high_bids": 2.9116666666666666,
+      "spent": 517.4526983666667,
+      "first_win_round": 4.253666666666667,
+      "no_win_rate": 0.0,
+      "high_bid_share": 0.6085835713788058
+    },
+    {
+      "permits": 4,
+      "policy": "split",
+      "return": 223.28470096974334,
+      "gap": -29.61516314663543,
+      "first": 0.34883333333333333,
+      "wins": 2.954833333333333,
+      "early_wins": 0.58,
+      "bids": 7.468166666666667,
+      "low_bids": 6.884,
+      "high_bids": 0.5841666666666666,
+      "spent": 521.6791176833309,
+      "first_win_round": 5.8785,
+      "no_win_rate": 0.0,
+      "high_bid_share": 0.07822089312414916
+    }
+  ],
+  "paired": [
+    {
+      "permits": 2,
+      "left": "q",
+      "right": "primary_fixed",
+      "metric": "return",
+      "difference": -0.6476382219547429,
+      "seed_low": -5.495326827394917,
+      "seed_high": 4.200050383485433,
+      "path_low": -2.1130335573116397,
+      "path_high": 0.8177571134021541
+    },
+    {
+      "permits": 2,
+      "left": "q",
+      "right": "primary_fixed",
+      "metric": "gap",
+      "difference": -3.87184687635309,
+      "seed_low": -9.1117871781503,
+      "seed_high": 1.3680934254441177,
+      "path_low": -5.609553320039023,
+      "path_high": -2.1341404326671594
+    },
+    {
+      "permits": 2,
+      "left": "q",
+      "right": "primary_fixed",
+      "metric": "first",
+      "difference": -0.027033333333333333,
+      "seed_low": -0.05493526366216793,
+      "seed_high": 0.0008685969955012605,
+      "path_low": -0.03805669978620801,
+      "path_high": -0.016009966880458665
+    },
+    {
+      "permits": 2,
+      "left": "q",
+      "right": "legacy",
+      "metric": "return",
+      "difference": 50.002322264292296,
+      "seed_low": 45.15463365885211,
+      "seed_high": 54.850010869732465,
+      "path_low": 48.07220446881032,
+      "path_high": 51.93244005977427
+    },
+    {
+      "permits": 2,
+      "left": "q",
+      "right": "legacy",
+      "metric": "gap",
+      "difference": 46.514788016015935,
+      "seed_low": 41.27484771421873,
+      "seed_high": 51.754728317813154,
+      "path_low": 44.04813234297225,
+      "path_high": 48.98144368905962
+    },
+    {
+      "permits": 2,
+      "left": "q",
+      "right": "legacy",
+      "metric": "first",
+      "difference": 0.24896666666666667,
+      "seed_low": 0.22106473633783205,
+      "seed_high": 0.27686859699550126,
+      "path_low": 0.23392095478141314,
+      "path_high": 0.2640123785519202
+    },
+    {
+      "permits": 2,
+      "left": "q",
+      "right": "single",
+      "metric": "return",
+      "difference": 14.332745640450057,
+      "seed_low": 9.48505703500988,
+      "seed_high": 19.180434245890233,
+      "path_low": 12.595145287027735,
+      "path_high": 16.07034599387238
+    },
+    {
+      "permits": 2,
+      "left": "q",
+      "right": "single",
+      "metric": "gap",
+      "difference": 10.29607657833419,
+      "seed_low": 5.05613627653698,
+      "seed_high": 15.5360168801314,
+      "path_low": 8.24646728191735,
+      "path_high": 12.345685874751034
+    },
+    {
+      "permits": 2,
+      "left": "q",
+      "right": "single",
+      "metric": "first",
+      "difference": 0.033133333333333334,
+      "seed_low": 0.005231403004498741,
+      "seed_high": 0.061035263662167924,
+      "path_low": 0.02050868295078916,
+      "path_high": 0.04575798371587751
+    },
+    {
+      "permits": 2,
+      "left": "q",
+      "right": "split",
+      "metric": "return",
+      "difference": -0.6476382219547429,
+      "seed_low": -5.495326827394917,
+      "seed_high": 4.200050383485433,
+      "path_low": -2.1130335573116397,
+      "path_high": 0.8177571134021541
+    },
+    {
+      "permits": 2,
+      "left": "q",
+      "right": "split",
+      "metric": "gap",
+      "difference": -3.87184687635309,
+      "seed_low": -9.1117871781503,
+      "seed_high": 1.3680934254441177,
+      "path_low": -5.609553320039023,
+      "path_high": -2.1341404326671594
+    },
+    {
+      "permits": 2,
+      "left": "q",
+      "right": "split",
+      "metric": "first",
+      "difference": -0.027033333333333333,
+      "seed_low": -0.05493526366216793,
+      "seed_high": 0.0008685969955012605,
+      "path_low": -0.03805669978620801,
+      "path_high": -0.016009966880458665
+    },
+    {
+      "permits": 2,
+      "left": "q",
+      "right": "myopic",
+      "metric": "return",
+      "difference": 122.91934008866497,
+      "seed_low": 118.04901172258046,
+      "seed_high": 127.78966845474947,
+      "path_low": 120.796514516569,
+      "path_high": 125.04216566076096
+    },
+    {
+      "permits": 2,
+      "left": "q",
+      "right": "myopic",
+      "metric": "gap",
+      "difference": 124.87237871001494,
+      "seed_low": 119.60340618183064,
+      "seed_high": 130.14135123819926,
+      "path_low": 122.25584049016376,
+      "path_high": 127.48891692986612
+    },
+    {
+      "permits": 2,
+      "left": "q",
+      "right": "myopic",
+      "metric": "first",
+      "difference": 0.47936666666666666,
+      "seed_low": 0.45138082840412813,
+      "seed_high": 0.5073525049292051,
+      "path_low": 0.4664622761443184,
+      "path_high": 0.49227105718901504
+    },
+    {
+      "permits": 2,
+      "left": "primary_fixed",
+      "right": "legacy",
+      "metric": "return",
+      "difference": 50.64996048624703,
+      "seed_low": null,
+      "seed_high": null,
+      "path_low": 48.844380407625664,
+      "path_high": 52.4555405648684
+    },
+    {
+      "permits": 2,
+      "left": "primary_fixed",
+      "right": "legacy",
+      "metric": "gap",
+      "difference": 50.38663489236903,
+      "seed_low": null,
+      "seed_high": null,
+      "path_low": 48.120635806510904,
+      "path_high": 52.65263397822716
+    },
+    {
+      "permits": 2,
+      "left": "primary_fixed",
+      "right": "legacy",
+      "metric": "first",
+      "difference": 0.276,
+      "seed_low": null,
+      "seed_high": null,
+      "path_low": 0.26109708543459514,
+      "path_high": 0.2909029145654049
+    },
+    {
+      "permits": 2,
+      "left": "split",
+      "right": "single",
+      "metric": "return",
+      "difference": 14.980383862404803,
+      "seed_low": null,
+      "seed_high": null,
+      "path_low": 13.659055805340738,
+      "path_high": 16.301711919468868
+    },
+    {
+      "permits": 2,
+      "left": "split",
+      "right": "single",
+      "metric": "gap",
+      "difference": 14.16792345468728,
+      "seed_low": null,
+      "seed_high": null,
+      "path_low": 12.674985358403479,
+      "path_high": 15.660861550971081
+    },
+    {
+      "permits": 2,
+      "left": "split",
+      "right": "single",
+      "metric": "first",
+      "difference": 0.06016666666666667,
+      "seed_low": null,
+      "seed_high": null,
+      "path_low": 0.05004822406442147,
+      "path_high": 0.07028510926891186
+    },
+    {
+      "permits": 3,
+      "left": "q",
+      "right": "primary_fixed",
+      "metric": "return",
+      "difference": 2.2348507841372314,
+      "seed_low": -1.6018720195712706,
+      "seed_high": 6.071573587845734,
+      "path_low": 0.6961513535604815,
+      "path_high": 3.773550214713982
+    },
+    {
+      "permits": 3,
+      "left": "q",
+      "right": "primary_fixed",
+      "metric": "gap",
+      "difference": -0.3243558953568663,
+      "seed_low": -4.477300289606268,
+      "seed_high": 3.828588498892535,
+      "path_low": -2.2221903425137315,
+      "path_high": 1.5734785517999985
+    },
+    {
+      "permits": 3,
+      "left": "q",
+      "right": "primary_fixed",
+      "metric": "first",
+      "difference": 0.014566666666666667,
+      "seed_low": -0.007266464722573121,
+      "seed_high": 0.03639979805590646,
+      "path_low": 0.002023804144500225,
+      "path_high": 0.02710952918883311
+    },
+    {
+      "permits": 3,
+      "left": "q",
+      "right": "legacy",
+      "metric": "return",
+      "difference": 27.22613656718972,
+      "seed_low": 23.389413763481215,
+      "seed_high": 31.062859370898224,
+      "path_low": 25.396046547322754,
+      "path_high": 29.056226587056692
+    },
+    {
+      "permits": 3,
+      "left": "q",
+      "right": "legacy",
+      "metric": "gap",
+      "difference": 22.90716262141747,
+      "seed_low": 18.754218227168074,
+      "seed_high": 27.060107015666873,
+      "path_low": 20.495179908423353,
+      "path_high": 25.319145334411587
+    },
+    {
+      "permits": 3,
+      "left": "q",
+      "right": "legacy",
+      "metric": "first",
+      "difference": 0.12806666666666666,
+      "seed_low": 0.10623353527742688,
+      "seed_high": 0.14989979805590645,
+      "path_low": 0.11343926522227372,
+      "path_high": 0.14269406811105959
+    },
+    {
+      "permits": 3,
+      "left": "q",
+      "right": "single",
+      "metric": "return",
+      "difference": 24.43343749336823,
+      "seed_low": 20.596714689659727,
+      "seed_high": 28.270160297076735,
+      "path_low": 22.612321544008335,
+      "path_high": 26.254553442728128
+    },
+    {
+      "permits": 3,
+      "left": "q",
+      "right": "single",
+      "metric": "gap",
+      "difference": 18.90022497822192,
+      "seed_low": 14.747280583972522,
+      "seed_high": 23.053169372471327,
+      "path_low": 16.531324602395514,
+      "path_high": 21.269125354048327
+    },
+    {
+      "permits": 3,
+      "left": "q",
+      "right": "single",
+      "metric": "first",
+      "difference": 0.10456666666666667,
+      "seed_low": 0.08273353527742687,
+      "seed_high": 0.12639979805590645,
+      "path_low": 0.09001754252399703,
+      "path_high": 0.1191157908093363
+    },
+    {
+      "permits": 3,
+      "left": "q",
+      "right": "split",
+      "metric": "return",
+      "difference": 2.2348507841372314,
+      "seed_low": -1.6018720195712706,
+      "seed_high": 6.071573587845734,
+      "path_low": 0.6961513535604815,
+      "path_high": 3.773550214713982
+    },
+    {
+      "permits": 3,
+      "left": "q",
+      "right": "split",
+      "metric": "gap",
+      "difference": -0.3243558953568663,
+      "seed_low": -4.477300289606268,
+      "seed_high": 3.828588498892535,
+      "path_low": -2.2221903425137315,
+      "path_high": 1.5734785517999985
+    },
+    {
+      "permits": 3,
+      "left": "q",
+      "right": "split",
+      "metric": "first",
+      "difference": 0.014566666666666667,
+      "seed_low": -0.007266464722573121,
+      "seed_high": 0.03639979805590646,
+      "path_low": 0.002023804144500225,
+      "path_high": 0.02710952918883311
+    },
+    {
+      "permits": 3,
+      "left": "q",
+      "right": "myopic",
+      "metric": "return",
+      "difference": 98.3501446153521,
+      "seed_low": 94.52363175228375,
+      "seed_high": 102.17665747842044,
+      "path_low": 96.27546190035258,
+      "path_high": 100.4248273303516
+    },
+    {
+      "permits": 3,
+      "left": "q",
+      "right": "myopic",
+      "metric": "gap",
+      "difference": 101.43275968513068,
+      "seed_low": 96.95848134733448,
+      "seed_high": 105.90703802292684,
+      "path_low": 98.77744969466953,
+      "path_high": 104.08806967559183
+    },
+    {
+      "permits": 3,
+      "left": "q",
+      "right": "myopic",
+      "metric": "first",
+      "difference": 0.3662666666666667,
+      "seed_low": 0.3458107992344759,
+      "seed_high": 0.3867225340988574,
+      "path_low": 0.3538366085687163,
+      "path_high": 0.3786967247646172
+    },
+    {
+      "permits": 3,
+      "left": "primary_fixed",
+      "right": "legacy",
+      "metric": "return",
+      "difference": 24.991285783052493,
+      "seed_low": null,
+      "seed_high": null,
+      "path_low": 23.423951457131484,
+      "path_high": 26.558620108973503
+    },
+    {
+      "permits": 3,
+      "left": "primary_fixed",
+      "right": "legacy",
+      "metric": "gap",
+      "difference": 23.231518516774337,
+      "seed_low": null,
+      "seed_high": null,
+      "path_low": 21.16766611939836,
+      "path_high": 25.295370914150315
+    },
+    {
+      "permits": 3,
+      "left": "primary_fixed",
+      "right": "legacy",
+      "metric": "first",
+      "difference": 0.1135,
+      "seed_low": null,
+      "seed_high": null,
+      "path_low": 0.09960223101607833,
+      "path_high": 0.12739776898392166
+    },
+    {
+      "permits": 3,
+      "left": "split",
+      "right": "single",
+      "metric": "return",
+      "difference": 22.198586709231,
+      "seed_low": null,
+      "seed_high": null,
+      "path_low": 20.62998153233999,
+      "path_high": 23.767191886122013
+    },
+    {
+      "permits": 3,
+      "left": "split",
+      "right": "single",
+      "metric": "gap",
+      "difference": 19.22458087357879,
+      "seed_low": null,
+      "seed_high": null,
+      "path_low": 17.189448985924628,
+      "path_high": 21.259712761232954
+    },
+    {
+      "permits": 3,
+      "left": "split",
+      "right": "single",
+      "metric": "first",
+      "difference": 0.09,
+      "seed_low": null,
+      "seed_high": null,
+      "path_low": 0.07627341270543372,
+      "path_high": 0.10372658729456627
+    },
+    {
+      "permits": 4,
+      "left": "q",
+      "right": "primary_fixed",
+      "metric": "return",
+      "difference": -1.1213386765788405,
+      "seed_low": -3.9738218718036253,
+      "seed_high": 1.731144518645944,
+      "path_low": -2.7308864529306174,
+      "path_high": 0.4882090997729367
+    },
+    {
+      "permits": 4,
+      "left": "q",
+      "right": "primary_fixed",
+      "metric": "gap",
+      "difference": -2.318561177661077,
+      "seed_low": -5.2260864651404475,
+      "seed_high": 0.5889641098182952,
+      "path_low": -4.315736349525179,
+      "path_high": -0.32138600579697396
+    },
+    {
+      "permits": 4,
+      "left": "q",
+      "right": "primary_fixed",
+      "metric": "first",
+      "difference": 0.010333333333333333,
+      "seed_low": 0.0009202244135331945,
+      "seed_high": 0.019746442253133472,
+      "path_low": -0.0026011018308701762,
+      "path_high": 0.023267768497536846
+    },
+    {
+      "permits": 4,
+      "left": "q",
+      "right": "legacy",
+      "metric": "return",
+      "difference": 25.86159099435776,
+      "seed_low": 23.009107799132977,
+      "seed_high": 28.714074189582547,
+      "path_low": 24.002587513317543,
+      "path_high": 27.720594475397974
+    },
+    {
+      "permits": 4,
+      "left": "q",
+      "right": "legacy",
+      "metric": "gap",
+      "difference": 21.443947296524854,
+      "seed_low": 18.536422009045484,
+      "seed_high": 24.351472584004224,
+      "path_low": 19.02584687974271,
+      "path_high": 23.862047713306993
+    },
+    {
+      "permits": 4,
+      "left": "q",
+      "right": "legacy",
+      "metric": "first",
+      "difference": 0.1145,
+      "seed_low": 0.10508689108019986,
+      "seed_high": 0.12391310891980015,
+      "path_low": 0.10042370640457243,
+      "path_high": 0.12857629359542758
+    },
+    {
+      "permits": 4,
+      "left": "q",
+      "right": "single",
+      "metric": "return",
+      "difference": 25.86159099435776,
+      "seed_low": 23.009107799132977,
+      "seed_high": 28.714074189582547,
+      "path_low": 24.002587513317543,
+      "path_high": 27.720594475397974
+    },
+    {
+      "permits": 4,
+      "left": "q",
+      "right": "single",
+      "metric": "gap",
+      "difference": 21.443947296524854,
+      "seed_low": 18.536422009045484,
+      "seed_high": 24.351472584004224,
+      "path_low": 19.02584687974271,
+      "path_high": 23.862047713306993
+    },
+    {
+      "permits": 4,
+      "left": "q",
+      "right": "single",
+      "metric": "first",
+      "difference": 0.1145,
+      "seed_low": 0.10508689108019986,
+      "seed_high": 0.12391310891980015,
+      "path_low": 0.10042370640457243,
+      "path_high": 0.12857629359542758
+    },
+    {
+      "permits": 4,
+      "left": "q",
+      "right": "split",
+      "metric": "return",
+      "difference": -1.1213386765788405,
+      "seed_low": -3.9738218718036253,
+      "seed_high": 1.731144518645944,
+      "path_low": -2.7308864529306174,
+      "path_high": 0.4882090997729367
+    },
+    {
+      "permits": 4,
+      "left": "q",
+      "right": "split",
+      "metric": "gap",
+      "difference": -2.318561177661077,
+      "seed_low": -5.2260864651404475,
+      "seed_high": 0.5889641098182952,
+      "path_low": -4.315736349525179,
+      "path_high": -0.32138600579697396
+    },
+    {
+      "permits": 4,
+      "left": "q",
+      "right": "split",
+      "metric": "first",
+      "difference": 0.010333333333333333,
+      "seed_low": 0.0009202244135331945,
+      "seed_high": 0.019746442253133472,
+      "path_low": -0.0026011018308701762,
+      "path_high": 0.023267768497536846
+    },
+    {
+      "permits": 4,
+      "left": "q",
+      "right": "myopic",
+      "metric": "return",
+      "difference": 79.2492097892313,
+      "seed_low": 77.56230722812312,
+      "seed_high": 80.93611235033946,
+      "path_low": 77.21856684621484,
+      "path_high": 81.27985273224773
+    },
+    {
+      "permits": 4,
+      "left": "q",
+      "right": "myopic",
+      "metric": "gap",
+      "difference": 78.81802572875259,
+      "seed_low": 76.9483170187246,
+      "seed_high": 80.68773443878055,
+      "path_low": 76.23059974715538,
+      "path_high": 81.40545171034974
+    },
+    {
+      "permits": 4,
+      "left": "q",
+      "right": "myopic",
+      "metric": "first",
+      "difference": 0.296,
+      "seed_low": 0.2894183348664086,
+      "seed_high": 0.30258166513359136,
+      "path_low": 0.28394086150197023,
+      "path_high": 0.30805913849802974
+    },
+    {
+      "permits": 4,
+      "left": "primary_fixed",
+      "right": "legacy",
+      "metric": "return",
+      "difference": 26.982929670936603,
+      "seed_low": null,
+      "seed_high": null,
+      "path_low": 25.381287385619725,
+      "path_high": 28.58457195625348
+    },
+    {
+      "permits": 4,
+      "left": "primary_fixed",
+      "right": "legacy",
+      "metric": "gap",
+      "difference": 23.76250847418593,
+      "seed_low": null,
+      "seed_high": null,
+      "path_low": 21.660767375993082,
+      "path_high": 25.864249572378775
+    },
+    {
+      "permits": 4,
+      "left": "primary_fixed",
+      "right": "legacy",
+      "metric": "first",
+      "difference": 0.10416666666666667,
+      "seed_low": null,
+      "seed_high": null,
+      "path_low": 0.09029122733404915,
+      "path_high": 0.11804210599928419
+    },
+    {
+      "permits": 4,
+      "left": "split",
+      "right": "single",
+      "metric": "return",
+      "difference": 26.982929670936603,
+      "seed_low": null,
+      "seed_high": null,
+      "path_low": 25.381287385619725,
+      "path_high": 28.58457195625348
+    },
+    {
+      "permits": 4,
+      "left": "split",
+      "right": "single",
+      "metric": "gap",
+      "difference": 23.76250847418593,
+      "seed_low": null,
+      "seed_high": null,
+      "path_low": 21.660767375993082,
+      "path_high": 25.864249572378775
+    },
+    {
+      "permits": 4,
+      "left": "split",
+      "right": "single",
+      "metric": "first",
+      "difference": 0.10416666666666667,
+      "seed_low": null,
+      "seed_high": null,
+      "path_low": 0.09029122733404915,
+      "path_high": 0.11804210599928419
+    }
+  ],
+  "example": {
+    "item": "업무용 노트북 5대",
+    "grade": 1.0,
+    "round": 1,
+    "base_month": "2024-12",
+    "estimated_resale": 2520000,
+    "bonus": 130000,
+    "prices": [
+      1716000,
+      1947000
+    ],
+    "costs": [
+      1915320,
+      2150940
+    ],
+    "margins": [
+      73.468,
+      49.906
+    ],
+    "actions": {
+      "legacy": 1,
+      "single": 1,
+      "split": 1
+    }
+  }
+}

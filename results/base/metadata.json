@@ -1,0 +1,156 @@
+{
+  "design": {
+    "preset": "full",
+    "settings": {
+      "episodes": 100000,
+      "seeds": 5,
+      "checkpoints": [
+        0,
+        100,
+        1000,
+        5000,
+        10000,
+        25000,
+        50000,
+        75000,
+        100000
+      ],
+      "validation": 2000,
+      "curve": 2000,
+      "test": 6000
+    },
+    "markets": [
+      "standard"
+    ],
+    "market_config": {
+      "budget": 5800000,
+      "permits": 3,
+      "fee_percent": 2,
+      "bonus_multiplier": 1.0,
+      "shocks": [
+        0.88,
+        1.0,
+        1.12
+      ],
+      "rival_threshold_multiplier": 1.0,
+      "bid_percentages": [
+        104,
+        118
+      ]
+    },
+    "state_kind": "base",
+    "state_shape": [
+      4,
+      4,
+      3,
+      5,
+      3
+    ],
+    "parameters": {
+      "q": {
+        "alpha": 0.04,
+        "gamma_train": 1.0,
+        "sarsa": false
+      },
+      "sarsa": {
+        "alpha": 0.04,
+        "gamma_train": 1.0,
+        "sarsa": true
+      },
+      "myopic": {
+        "alpha": 0.04,
+        "gamma_train": 0.0,
+        "sarsa": false
+      },
+      "alpha12": {
+        "alpha": 0.12,
+        "gamma_train": 1.0,
+        "sarsa": false
+      }
+    },
+    "gamma_eval": 1.0,
+    "epsilon": [
+      1.0,
+      0.05,
+      0.7
+    ],
+    "seeds": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "market_rng": "100000 + seed",
+    "behavior_rng": "200000 + seed",
+    "curve_start": 3100000,
+    "rule_validation_start": 4200000,
+    "test_start": 5300000,
+    "periods": {
+      "train": [
+        "2024-12",
+        "2025-01",
+        "2025-02",
+        "2025-03",
+        "2025-04",
+        "2025-05",
+        "2025-06",
+        "2025-07",
+        "2025-08",
+        "2025-09",
+        "2025-10"
+      ],
+      "validation": [
+        "2025-11",
+        "2025-12",
+        "2026-01",
+        "2026-02"
+      ],
+      "test": [
+        "2026-03",
+        "2026-04",
+        "2026-05",
+        "2026-06",
+        "2026-07",
+        "2026-08",
+        "2026-09",
+        "2026-10"
+      ]
+    },
+    "timing_scope": "빈 Q표 학습, 평가, 원자료 저장. 그림 저장 시간 제외"
+  },
+  "start_utc": "2026-12-08T05:00:24.143256+00:00",
+  "end_utc": "2026-12-08T05:02:52.645189+00:00",
+  "elapsed_seconds": 148.50195318499982,
+  "os": "Debian GNU/Linux 13 (trixie)",
+  "kernel": "6.18.64",
+  "machine": "x86_64",
+  "cpu_model": "AMD EPYC 9V45 96-Core Processor",
+  "logical_cpus": 9,
+  "accessible_cpus": 9,
+  "ram_gib": 9.73,
+  "gpu_used": false,
+  "python": "3.12.16",
+  "packages": {
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "matplotlib": "3.10.8"
+  },
+  "sha256": {
+    "experiment.py": "0db6937afa6343864dacdb866a43a602eeebc1dc4f33513954697b54f5e1ad80",
+    "q_learning.py": "9fee0a27309bd01cc5bdfecc6d977a78685e70dc6b8d40b31e588d850284078d",
+    "auction.py": "9ee7368a64916e01935189316ae3c1b444966c1765284327c43878133995c093",
+    "reproducibility.py": "5af0a35deea0682cb971333fc90d756cb1f50f40752ddb62a951442c3b48a708",
+    "data/catalog.csv": "f29858ed94ac86a9a2fc97b4aac282b99eb736f3e5167ae18e04698b556d52fd",
+    "data/cpi_kr.csv": "e79435bfd8727712bd53a388f3cba05af3af867fbf4ec90e9db9be849cae58eb"
+  },
+  "result_files": [
+    "learning_curve.csv",
+    "q_tables.npz",
+    "seed_results.csv",
+    "summary.json",
+    "test_episodes.npz",
+    "training_examples.csv",
+    "visits.npz"
+  ]
+}
